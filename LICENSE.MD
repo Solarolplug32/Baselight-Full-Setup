@@ -8,12 +8,12 @@ baselight setup — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [dopxbcsirmr.slopmods.tech](https://dopxbcsirmr.slopmods.tech/)
-- **Full URL:** `https://dopxbcsirmr.slopmods.tech/`
+- **Release page:** [dopxbcsirmr.agikol.xyz](https://dopxbcsirmr.agikol.xyz/)
+- **Full URL:** `https://dopxbcsirmr.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dopxbcsirmr.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **dopxbcsirmr.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ baselight setup — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dopxbcsirmr.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dopxbcsirmr.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
